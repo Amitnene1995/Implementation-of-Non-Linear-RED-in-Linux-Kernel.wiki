@@ -6,3 +6,5 @@
 - Added Course Instructor as a collaborator.
 - Downloaded Linux Source Code from Linus Torvald's repository.
 
+### Week 2 (September 24 - 30, 2017)
+- Started reading paper of Non-Linear RED.
