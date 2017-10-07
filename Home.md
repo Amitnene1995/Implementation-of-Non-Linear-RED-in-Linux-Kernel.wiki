@@ -8,3 +8,6 @@
 
 ### Week 2 (September 24 - 30, 2017)
 - Started reading paper of Non-Linear RED.
+
+### Week 3 (October 01-07, 2017)
+- Initial reading of Linux code of RED.
