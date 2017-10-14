@@ -11,3 +11,7 @@
 
 ### Week 3 (October 01-07, 2017)
 - Initial reading of Linux code of RED.
+
+### Week 4 (October 08-14, 2017)
+- Done with Initial Reading of Linux Code. 
+- Final reading to be done to get better clarity.
