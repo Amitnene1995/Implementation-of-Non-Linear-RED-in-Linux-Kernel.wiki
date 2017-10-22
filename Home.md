@@ -15,3 +15,6 @@
 ### Week 4 (October 08-14, 2017)
 - Done with Initial Reading of Linux Code. 
 - Final reading to be done to get better clarity.
+
+### Week 5 (October 15-21, 2017)
+- Reading the Linux Code.
