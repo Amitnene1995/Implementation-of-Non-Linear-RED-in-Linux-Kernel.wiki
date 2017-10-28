@@ -18,3 +18,7 @@
 
 ### Week 5 (October 15-21, 2017)
 - Reading the Linux Code.
+
+### Week 5 (October 22-28, 2017)
+- Added the initial NLRED code in Linux kernel.
+- Testing yet to be done.
