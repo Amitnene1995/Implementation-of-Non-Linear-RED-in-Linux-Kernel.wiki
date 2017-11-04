@@ -22,3 +22,8 @@
 ### Week 5 (October 22-28, 2017)
 - Added the initial NLRED code in Linux kernel.
 - Testing yet to be done.
+
+### Week 6 (October 29-Nov 4, 2017)
+- Compiled the Linux Kernel successfully
+- Deployed the NLRED AQM on the Router
+- Started Learning basics of Flent (The FLExible Network Tester)
