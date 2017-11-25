@@ -41,3 +41,9 @@
 - Sent the generated NLRED Test results to the instructor for review
 - Improved the indentation of the code as suggested by the instructor
 - Generated the patch for NLRED AQM in Linux kernel
+
+## Summary
+- Successfully completed the implementation of NLRED in Linux kernel
+
+## List of files modified:
+- /include/net/red.h
