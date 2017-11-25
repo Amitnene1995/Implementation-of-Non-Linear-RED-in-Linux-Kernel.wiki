@@ -4,9 +4,9 @@
 - Installed git and learned some basics about git.
 - Created a repository in github.
 - Added Course Instructor as a collaborator.
-- Downloaded Linux Source Code from Linus Torvald's repository.
 
 ### Week 2 (September 24 - 30, 2017)
+- Created a clone of the latest Linux Kernel 4.13.1 from https://www.kernel.org/.
 - Started reading paper of Non-Linear RED.
 
 ### Week 3 (October 01-07, 2017)
@@ -29,7 +29,15 @@
 - Started Learning basics of Flent (The FLExible Network Tester)
 
 ### Week 8 (November 5-11, 2017)
-- Testing on Flent.
+- Successfully Setup the topology Client<--->Router<--->Server
+- Deployed the NLRED AQM on the Router
+- Learnt basics of Flent (The FLExible Network Tester) from https://flent.org
+- Installed the Flent tool on the Client
+- Started Testing NLRED AQM using Flent
+
 
 ### Week 9 (November 12-19, 2017)
-- Under Review.
+- Successfully completed testing of NLRED AQM using Flent
+- Sent the generated NLRED Test results to the instructor for review
+- Improved the indentation of the code as suggested by the instructor
+- Generated the patch for NLRED AQM in Linux kernel
